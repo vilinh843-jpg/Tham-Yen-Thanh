@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dưới Tán Hoa Nhài — Hồ Sơ Số 09</title>
+  <meta name="description" content="Thế giới thuần nhập vai đô thị u tối Dưới Tán Hoa Nhài — Thành phố Sương Cảng & Trần Minh Khải (21+ hư cấu)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a0d;
+      --bg-elev: #121318;
+      --surface: #16171e;
+      --surface-2: #1e2029;
+      --border: #2c2831;
+      --border-strong: #413844;
+      --text: #efece6;
+      --muted: #a9a299;
+      --crimson: #a61c2e;
+      --crimson-hover: #c2253a;
+      --crimson-soft: #e97584;
+      --brass: #d6b47b;
+      --radius: 14px;
+      --shadow: 0 18px 44px rgba(0, 0, 0, 0.5);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', 'Segoe UI', 'Roboto', 'Noto Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background:
+        radial-gradient(900px 520px at 12% -6%, rgba(166, 28, 46, 0.16), transparent 60%),
+        radial-gradient(700px 440px at 90% 10%, rgba(214, 180, 123, 0.08), transparent 58%),
+        var(--bg);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+
+    .container {
+      width: min(1120px, 100% - 32px);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(10, 10, 13, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 66px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .brand-mark {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--crimson);
+      box-shadow: 0 0 12px rgba(194, 37, 58, 0.8);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      padding: 10px 13px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+      border-radius: 9px;
+      transition: color 0.18s ease, background 0.18s ease;
+    }
+    .nav a:hover { color: var(--text); background: rgba(255, 255, 255, 0.05); }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--crimson-soft);
+      background: rgba(166, 28, 46, 0.14);
+      border: 1px solid rgba(166, 28, 46, 0.42);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1, h2, h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      line-height: 1.2;
+      margin: 0 0 14px;
+      color: #f8f5ef;
+    }
+    .hero h1 { font-size: clamp(2.2rem, 4.4vw, 3.45rem); letter-spacing: 0.01em; }
+    .hero-lead {
+      font-size: 1.05rem;
+      color: #d6d0c6;
+      max-width: 58ch;
+      margin: 0 0 24px;
+    }
+    .hero-quote {
+      border-left: 3px solid var(--crimson);
+      padding: 12px 18px;
+      background: rgba(255, 255, 255, 0.025);
+      border-radius: 0 10px 10px 0;
+      font-style: italic;
+      color: #e6dfd5;
+      margin: 0 0 28px;
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.14s ease;
+    }
+    .btn-primary {
+      background: var(--crimson);
+      color: #fff;
+      box-shadow: 0 10px 26px rgba(166, 28, 46, 0.35);
+    }
+    .btn-primary:hover { background: var(--crimson-hover); transform: translateY(-1px); }
+    .btn-ghost {
+      background: var(--surface);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .btn-ghost:hover { background: var(--surface-2); border-color: var(--brass); }
+
+    .dossier-card {
+      background: linear-gradient(180deg, #18171e 0%, #111217 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .dossier-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px dashed var(--border-strong);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      color: var(--brass);
+    }
+    .stamp {
+      border: 1px solid var(--crimson);
+      color: var(--crimson-soft);
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+    .meta-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+    .meta-list li {
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+    .meta-label { color: var(--muted); font-weight: 500; }
+
+    /* Sections */
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    .sec-head { margin-bottom: 30px; max-width: 68ch; }
+    .sec-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 8px;
+    }
+    .sec-head h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); }
+    .sec-head p { margin: 0; color: var(--muted); }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.24rem; margin-bottom: 10px; }
+    .card p { margin: 0 0 10px; color: #d4cec4; font-size: 0.95rem; }
+    .card p:last-child { margin-bottom: 0; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .tag {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      border: 1px solid var(--border-strong);
+      color: var(--brass);
+    }
+
+    /* Live Preview Cards (matching ai-studio-system.md exact pure HTML+CSS styles) */
+    .preview-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .dthn-alert {
+      font-family: 'Segoe UI', 'Roboto', 'Noto Sans', -apple-system, sans-serif;
+      width: 100%;
+      background: #101115;
+      border: 1px solid #2a2428;
+      border-left: 3.5px solid #a61c2e;
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin: 0 0 18px;
+      color: #eae6df;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+      line-height: 1.5;
+    }
+    .dthn-alert-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .dthn-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #e56b7a; }
+    .dthn-dot { width: 7px; height: 7px; border-radius: 50%; background: #c82338; display: inline-block; }
+    .dthn-time { font-size: 11px; color: #8d8782; }
+    .dthn-alert-title { font-size: 14px; font-weight: 700; color: #f7f3ec; margin-bottom: 3px; }
+    .dthn-alert-desc { font-size: 13px; color: #c8c2b8; }
+
+    .dthn-card {
+      font-family: 'Segoe UI', 'Roboto', 'Noto Sans', -apple-system, sans-serif;
+      width: 100%;
+      background: #111216;
+      border: 1px solid #2c272b;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      color: #eae6df;
+      line-height: 1.52;
+    }
+    .dthn-card input[type="radio"] { display: none; }
+    .dthn-hd { background: #18161a; border-bottom: 1px solid #2c272b; padding: 13px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .dthn-title { font-size: 15px; font-weight: 700; color: #f7f3ec; }
+    .dthn-sub { font-size: 11.5px; color: #9a938c; margin-top: 2px; }
+    .dthn-stamp { border: 1px solid #a61c2e; color: #e56b7a; font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 4px; letter-spacing: 0.08em; background: rgba(166, 28, 46, 0.12); white-space: nowrap; }
+    .dthn-tabs { display: flex; background: #141519; border-bottom: 1px solid #2c272b; padding: 6px 10px 0; gap: 6px; flex-wrap: wrap; }
+    .dthn-tabs label { font-size: 12px; font-weight: 600; color: #9a938c; padding: 8px 12px; border-radius: 8px 8px 0 0; cursor: pointer; border: 1px solid transparent; border-bottom: none; }
+    #demo-t1:checked ~ .dthn-tabs label[for="demo-t1"],
+    #demo-t2:checked ~ .dthn-tabs label[for="demo-t2"],
+    #demo-t3:checked ~ .dthn-tabs label[for="demo-t3"] { background: #111216; color: #e56b7a; border-color: #2c272b; font-weight: 700; }
+    .dthn-body { padding: 14px 16px; }
+    .dthn-pane { display: none; }
+    #demo-t1:checked ~ .dthn-body .dthn-p1,
+    #demo-t2:checked ~ .dthn-body .dthn-p2,
+    #demo-t3:checked ~ .dthn-body .dthn-p3 { display: block; }
+    .dthn-item { background: #18191e; border: 1px solid #29272b; border-radius: 9px; padding: 10px 12px; margin-bottom: 8px; font-size: 13px; color: #ddd7ce; }
+    .dthn-item:last-child { margin-bottom: 0; }
+    .dthn-item summary { font-weight: 700; color: #d6b47b; cursor: pointer; list-style: none; }
+
+    .dthn-ph {
+      font-family: 'Segoe UI', 'Roboto', 'Noto Sans', -apple-system, sans-serif;
+      width: 100%;
+      max-width: 320px;
+      background: #090a0d;
+      border-radius: 32px;
+      padding: 8px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+      border: 1.5px solid #2e2b30;
+      margin: 0 auto;
+      color: #eae6df;
+    }
+    .dthn-ph-scr { background: #121318; border-radius: 25px; overflow: hidden; display: flex; flex-direction: column; min-height: 410px; }
+    .dthn-ph-scr input[type="radio"] { display: none; }
+    .dthn-ph-sb { background: #0d0e12; color: #9a938c; padding: 8px 16px; display: flex; justify-content: space-between; font-size: 10.5px; font-weight: 600; }
+    .dthn-ph-hd { background: #16171d; border-bottom: 1px solid #26242a; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; font-size: 13.2px; font-weight: 700; color: #f7f3ec; }
+    .dthn-ph-tag { font-size: 10px; background: rgba(166, 28, 46, 0.18); color: #e56b7a; padding: 2px 8px; border-radius: 999px; font-weight: 700; }
+    .dthn-ph-views { flex: 1; padding: 12px; }
+    .dthn-ph-v { display: none; }
+    #demo-pt1:checked ~ .dthn-ph-views .dthn-pv1,
+    #demo-pt2:checked ~ .dthn-ph-views .dthn-pv2,
+    #demo-pt3:checked ~ .dthn-ph-views .dthn-pv3 { display: block; }
+    .dthn-msg { background: #1b1c23; border: 1px solid #2a2830; border-radius: 11px; padding: 10px 12px; margin-bottom: 9px; font-size: 12.6px; line-height: 1.48; }
+    .dthn-msg-from { font-size: 11px; font-weight: 700; color: #d6b47b; margin-bottom: 4px; display: flex; justify-content: space-between; }
+    .dthn-ph-dock { background: #16171d; border-top: 1px solid #26242a; display: grid; grid-template-columns: repeat(3, 1fr); padding: 6px 8px; gap: 4px; }
+    .dthn-ph-dock label { text-align: center; font-size: 11.5px; font-weight: 600; color: #8d8782; padding: 8px 4px; border-radius: 8px; cursor: pointer; }
+    #demo-pt1:checked ~ .dthn-ph-dock label[for="demo-pt1"],
+    #demo-pt2:checked ~ .dthn-ph-dock label[for="demo-pt2"],
+    #demo-pt3:checked ~ .dthn-ph-dock label[for="demo-pt3"] { background: rgba(166, 28, 46, 0.18); color: #f39ba6; font-weight: 700; }
+    .dthn-ph-bar { background: #16171d; padding: 3px 0 7px; display: flex; justify-content: center; }
+    .dthn-ph-bar span { width: 92px; height: 4px; border-radius: 999px; background: #35333b; }
+
+    /* Profile Builder */
+    .preset-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .builder-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: start; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 0.86rem; font-weight: 600; color: #dfd8cd; }
+    .field input, .field textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      background: #101116;
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      font-size: 0.92rem;
+    }
+    .field textarea { min-height: 76px; resize: vertical; }
+    .code-box {
+      background: #0d0e12;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+      line-height: 1.6;
+      color: #e6dfd5;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 470px;
+      overflow-y: auto;
+    }
+
+    /* Command Table */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; min-width: 560px; }
+    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--border); font-size: 0.93rem; }
+    th { background: #1a1b22; color: var(--brass); font-weight: 600; }
+    tr:last-child td { border-bottom: none; }
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.86em;
+      background: rgba(166, 28, 46, 0.16);
+      color: #f39ba6;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
+    /* Chuyen Sinh Tabs */
+    .tab-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .tab-btn {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: rgba(166, 28, 46, 0.2);
+      border-color: var(--crimson);
+      color: #fff;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .grid-2, .preview-grid, .builder-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .hero { padding: 48px 0 40px; }
+      section { padding: 46px 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Dưới Tán Hoa Nhài">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Dưới Tán Hoa Nhài</span>
+      </a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="#boi-canh">Bối cảnh</a>
+        <a href="#xem-truoc">Thẻ hệ thống</a>
+        <a href="#tao-ho-so">Tạo hồ sơ</a>
+        <a href="#huong-dan">Hướng dẫn</a>
+        <a href="#chuyen-sinh">Chuyển sinh</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Hồ Sơ Số 09 · 21+ Hư Cấu · Dark Thriller &amp; Soft Yandere</div>
+          <h1>Dưới Tán Hoa Nhài</h1>
+          <p class="hero-lead">
+            Đêm Thứ Sáu 13/11/2026 tại Thành phố Sương Cảng. Bạn vô tình bước vào con hẻm mưa sau Xưởng Phục Chế Nhài Mộc — trở thành nhân chứng sống duy nhất của kẻ sát nhân mang biệt danh <strong>"Người Phục Chế"</strong>. Lẽ ra bạn phải biến mất ngay đêm đó, nhưng hắn lại tháo găng tay và nghiêng ô che mưa cho bạn.
+          </p>
+          <blockquote class="hero-quote">
+            "Mưa lạnh lắm. Đứng ngoài này thêm chút nữa là cảm đấy — vào nhà tôi pha ly trà gừng trước đã."
+          </blockquote>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#tao-ho-so">Tạo Hồ Sơ 1-Chạm</a>
+            <a class="btn btn-ghost" href="#boi-canh">Đọc Hồ Sơ Thế Giới</a>
+          </div>
+        </div>
+
+        <aside class="dossier-card" aria-label="Tóm tắt nhân vật Trần Minh Khải">
+          <div class="dossier-head">
+            <span>DOSSIER // SC-09</span>
+            <span class="stamp">MẬT · 21+</span>
+          </div>
+          <ul class="meta-list">
+            <li><span class="meta-label">Nhân vật chính</span><span><strong>Trần Minh Khải</strong> (29 tuổi)</span></li>
+            <li><span class="meta-label">Vỏ bọc ban ngày</span><span>Chuyên viên phục chế tranh cổ · Chủ tiệm hoa đêm Nhài Mộc</span></li>
+            <li><span class="meta-label">Bản chất đêm</span><span>"Người Phục Chế" — sạch dấu vết, điềm tĩnh tuyệt đối</span></li>
+            <li><span class="meta-label">Cách yêu</span><span>Soft Yandere: dịu dàng chăm sóc, chiếm hữu ngầm &amp; âm thầm dọn sạch mối đe dọa</span></li>
+            <li><span class="meta-label">Mở màn</span><span>23:15 · Thứ Sáu 13/11/2026 · Hẻm sau Nhài Mộc</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="boi-canh">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">01 · Hồ Sơ Thế Giới</div>
+          <h2>Sương Cảng, Xưởng Nhài Mộc &amp; Hai Mặt Của Khải</h2>
+          <p>Một thế giới thuần nhập vai không điểm số, không tung xúc xắc — nơi mọi căng thẳng đều nằm trong ánh mắt, mùi hoa nhài ướt mưa và ranh giới mong manh giữa được cưng chiều với bị giam giữ.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Thành Phố Sương Cảng</h3>
+            <p>Đô thị ven biển hiện đại luôn chìm trong mưa phùn đêm và sương muối tràn về từ cảng hàng hóa. Khu Phố Cổ Bến Đèn rọi ánh đèn vàng sodium mờ nhòe, nơi ít camera và đầy những con hẻm sâu.</p>
+            <p>Suốt 18 tháng qua, Đội trưởng hình sự <strong>Lê Quốc Bảo</strong> vẫn đang lần theo Hồ Sơ Số 09 về 3 vụ mất tích không dấu vết trong đêm mưa.</p>
+            <div class="tag-row"><span class="tag">Đô thị Noir</span><span class="tag">Mưa đêm</span></div>
+          </article>
+
+          <article class="card">
+            <h3>Xưởng Nhài Mộc (3 Tầng)</h3>
+            <p><strong>Tầng 1:</strong> Xưởng phục chế tranh cổ &amp; tiệm hoa mở muộn tới 22:00, thơm mùi tinh dầu thông và hoa nhài trắng.</p>
+            <p><strong>Tầng 2–3:</strong> Căn nhà ấm cúng, sạch sẽ đến kỳ lạ, luôn có trà gừng nóng và ánh đèn vàng dịu.</p>
+            <p><strong>Tầng hầm:</strong> Kho lạnh giữ hoa và phòng hóa chất bảo tồn luôn khóa kín bằng chìa cơ.</p>
+            <div class="tag-row"><span class="tag">Tiệm hoa đêm</span><span class="tag">Phòng kín</span></div>
+          </article>
+
+          <article class="card">
+            <h3>Trần Minh Khải (29 Tuổi)</h3>
+            <p>Trước mặt người ngoài: lịch thiệp, ít nói, đôi tay khéo léo cứu sống những bức sơn dầu cũ. Trước mặt bạn: dịu dàng, kiên nhẫn, nhớ từng bữa ăn giấc ngủ và dễ mềm lòng khi bạn ngoan.</p>
+            <p>Nhưng chỉ cần có ai làm bạn tổn thương hay kéo bạn rời khỏi tầm mắt anh, vấn đề đó sẽ biến mất thật gọn gàng mà anh vẫn về nhà mua đúng món bánh bạn thích.</p>
+            <div class="tag-row"><span class="tag">Soft Yandere</span><span class="tag">Chiếm hữu ngầm</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="xem-truoc">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">02 · Trải Nghiệm Trên Google AI Studio</div>
+          <h2>Xem Trước Thông Báo Hệ Thống &amp; Thẻ Tương Tác</h2>
+          <p>Bạn có thể bấm trực tiếp vào các tab bên dưới để trải nghiệm đúng giao diện thẻ sẽ hiển thị trong cuộc trò chuyện.</p>
+        </div>
+
+        <div class="preview-grid">
+          <div>
+            <div class="dthn-alert" role="status" aria-label="Mẫu thông báo hệ thống">
+              <div class="dthn-alert-top">
+                <span class="dthn-badge"><span class="dthn-dot"></span>THÔNG BÁO HỆ THỐNG · HỒ SƠ 09</span>
+                <span class="dthn-time">13/11/2026 · 23:17</span>
+              </div>
+              <div class="dthn-alert-title">Nhân Chứng Duy Nhất Đã Được Ghi Nhận</div>
+              <div class="dthn-alert-desc">Quy tắc 5 năm của "Người Phục Chế" vừa bị phá vỡ dưới cơn mưa Bến Đèn. Trần Minh Khải đã cất găng tay và chọn giữ bạn lại thay vì bịt miệng.</div>
+            </div>
+
+            <div class="dthn-card">
+              <input type="radio" name="demo-case" id="demo-t1" checked />
+              <input type="radio" name="demo-case" id="demo-t2" />
+              <input type="radio" name="demo-case" id="demo-t3" />
+              <div class="dthn-hd">
+                <div>
+                  <div class="dthn-title">Hồ Sơ Vụ Án "Người Phục Chế" (/case)</div>
+                  <div class="dthn-sub">13/11/2026 · 23:17 · Phố Cổ Bến Đèn</div>
+                </div>
+                <div class="dthn-stamp">HỒ SƠ 09 · MẬT</div>
+              </div>
+              <div class="dthn-tabs">
+                <label for="demo-t1">Manh mối bạn thấy</label>
+                <label for="demo-t2">Báo chí đưa tin</label>
+                <label for="demo-t3">Động thái cảnh sát</label>
+              </div>
+              <div class="dthn-body">
+                <div class="dthn-pane dthn-p1">
+                  <details class="dthn-item" open>
+                    <summary>Chiếc túi bạt đen &amp; mùi chất tẩy</summary>
+                    <p>Đêm mưa 23:15 sau xưởng Nhài Mộc, mùi dung dịch tẩy rửa sắc lạnh bị át đi bởi hương hoa nhài nở dày dưới mưa.</p>
+                  </details>
+                </div>
+                <div class="dthn-pane dthn-p2">
+                  <div class="dthn-item"><strong>Bản tin Sương Cảng:</strong> 3 đối tượng có tiền án ngầm đã mất tích không dấu vết trong 18 tháng qua vào những đêm mưa lớn.</div>
+                </div>
+                <div class="dthn-pane dthn-p3">
+                  <div class="dthn-item"><strong>Đội trưởng Lê Quốc Bảo:</strong> Đang rà soát camera khu vực Bến Đèn, chưa có manh mối nào chỉ thẳng vào Xưởng Nhài Mộc.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dthn-ph" aria-label="Xem trước thẻ điện thoại /phone">
+            <div class="dthn-ph-scr">
+              <input type="radio" name="demo-ph" id="demo-pt1" checked />
+              <input type="radio" name="demo-ph" id="demo-pt2" />
+              <input type="radio" name="demo-ph" id="demo-pt3" />
+              <div class="dthn-ph-sb"><span>23:42</span><span>Sương Cảng · 4G</span></div>
+              <div class="dthn-ph-hd"><span>Điện Thoại (/phone)</span><span class="dthn-ph-tag">Đêm mưa</span></div>
+              <div class="dthn-ph-views">
+                <div class="dthn-ph-v dthn-pv1">
+                  <div class="dthn-msg">
+                    <div class="dthn-msg-from"><span>Minh Khải</span><span>23:40</span></div>
+                    Tôi để sẵn túi cháo nóng với áo khô trên bàn tầng hai rồi. Em tắm nước ấm đi kẻo lạnh nhé.
+                  </div>
+                  <div class="dthn-msg">
+                    <div class="dthn-msg-from"><span>Minh Khải</span><span>23:41</span></div>
+                    Đừng sợ. Ngoài kia mưa to lắm, tối nay cứ ở đây với tôi.
+                  </div>
+                </div>
+                <div class="dthn-ph-v dthn-pv2">
+                  <div class="dthn-msg">
+                    <div class="dthn-msg-from"><span>Cuộc gọi nhỡ</span><span>23:12</span></div>
+                    Không có cuộc gọi mới. Đèn hành lang ngoài hẻm vừa tắt.
+                  </div>
+                </div>
+                <div class="dthn-ph-v dthn-pv3">
+                  <div class="dthn-msg">
+                    <div class="dthn-msg-from"><span>Bản Tin Sương Cảng</span><span>13/11</span></div>
+                    Cảnh báo mưa lớn kéo dài đến rạng sáng tại khu vực Bến Đèn và cảng Đông Hải.
+                  </div>
+                </div>
+              </div>
+              <div class="dthn-ph-dock">
+                <label for="demo-pt1">Tin nhắn</label>
+                <label for="demo-pt2">Cuộc gọi</label>
+                <label for="demo-pt3">Tin nóng</label>
+              </div>
+              <div class="dthn-ph-bar"><span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tao-ho-so">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">03 · Tin Nhắn Đầu Tiên</div>
+          <h2>Trình Tạo Hồ Sơ Nhân Vật 1-Chạm (21+)</h2>
+          <p>Điền nhanh thông tin của bạn hoặc chọn 1 trong 3 gợi ý có sẵn bên dưới, sau đó bấm sao chép để dán thẳng làm tin nhắn đầu tiên.</p>
+        </div>
+
+        <div class="preset-bar" role="group" aria-label="Chọn nhân vật gợi ý nhanh">
+          <button type="button" class="btn btn-ghost" data-preset="1">Gợi ý 1 · Người Tăng Ca</button>
+          <button type="button" class="btn btn-ghost" data-preset="2">Gợi ý 2 · Hàng Xóm Mới</button>
+          <button type="button" class="btn btn-ghost" data-preset="3">Gợi ý 3 · Khách Lấy Tranh</button>
+        </div>
+
+        <div class="builder-grid">
+          <form class="card form-grid" id="profileForm" autocomplete="off">
+            <div class="field">
+              <label for="f-name">Tên nhân vật</label>
+              <input id="f-name" type="text" placeholder="Ví dụ: Hạ Vy" />
+            </div>
+            <div class="field">
+              <label for="f-age">Tuổi (21+) &amp; Giới tính</label>
+              <input id="f-age" type="text" placeholder="Ví dụ: 24 tuổi · Nữ" />
+            </div>
+            <div class="field full">
+              <label for="f-job">Công việc / Đời sống tại Sương Cảng</label>
+              <input id="f-job" type="text" placeholder="Ví dụ: Thiết kế đồ họa hay tăng ca muộn ở trung tâm" />
+            </div>
+            <div class="field full">
+              <label for="f-look">Ngoại hình &amp; Trang phục đêm mưa 13/11</label>
+              <input id="f-look" type="text" placeholder="Ví dụ: Áo trench coat màu be ướt sũng vai, tóc buộc thấp" />
+            </div>
+            <div class="field full">
+              <label for="f-trait">Tính cách &amp; Cách xưng hô</label>
+              <input id="f-trait" type="text" placeholder="Ví dụ: Trầm tĩnh, quan sát nhanh, xưng tôi/anh hoặc em/anh" />
+            </div>
+            <div class="field full">
+              <label for="f-react">Phản xạ khi gặp nguy hiểm</label>
+              <input id="f-react" type="text" placeholder="Ví dụ: Đứng khựng cố giữ giọng bình tĩnh, âm thầm tìm lối thoát" />
+            </div>
+            <div class="field full">
+              <label for="f-why">Lý do vô tình có mặt ở hẻm sau Nhài Mộc lúc 23:15</label>
+              <textarea id="f-why" placeholder="Ví dụ: Đi tắt về căn hộ tránh mưa lớn thì ô bị gió lật..."></textarea>
+            </div>
+            <div class="field full">
+              <label for="f-habit">Thói quen nhỏ / Món ăn uống thích hoặc dị ứng</label>
+              <input id="f-habit" type="text" placeholder="Ví dụ: Hay bỏ bữa tối, dễ lạnh tay, thích trà gừng mật ong" />
+            </div>
+            <div class="field full">
+              <label for="f-secret">Bí mật riêng (Khải &amp; cảnh sát sẽ không tự biết)</label>
+              <textarea id="f-secret" placeholder="Ví dụ: Trong điện thoại đang có bản ghi âm hoặc ảnh vô tình chụp nhòe..."></textarea>
+            </div>
+          </form>
+
+          <div class="card">
+            <h3>Khung Tin Nhắn Sẵn Sàng</h3>
+            <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 14px;">Sao chép nguyên khung dưới đây và gửi làm tin nhắn đầu tiên trước khi nhắn <strong>Bắt đầu</strong>.</p>
+            <pre class="code-box" id="profileOutput"></pre>
+            <div class="btn-row" style="margin-top: 16px;">
+              <button type="button" class="btn btn-primary" id="copyProfileBtn">Sao chép Tin Nhắn Đầu Tiên</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="huong-dan">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">04 · Hướng Dẫn Nhập Vai</div>
+          <h2>Các Lệnh Tiện Ích Trong Cuộc Trò Chuyện</h2>
+          <p>Gõ riêng lệnh để chỉ xem thẻ, hoặc gõ kèm hành động/lời thoại để xem ngay ở cuối đoạn truyện.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Khi bạn muốn...</th>
+                <th>Lệnh cần nhắn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Mở Điện Thoại Cá Nhân (tin nhắn từ Khải, cuộc gọi, tin nóng Sương Cảng)</td><td><code>/phone</code></td></tr>
+              <tr><td>Xem Hồ Sơ Vụ Án "Người Phục Chế" (manh mối, báo chí, cảnh sát)</td><td><code>/case</code></td></tr>
+              <tr><td>Mở Nhật Ký Mùi Hoa Nhài (hành trình, những lần Khải chăm sóc, ghi chú)</td><td><code>/diary</code></td></tr>
+              <tr><td>Xem Hồ Sơ Nhân Vật &amp; Ranh Giới hiện tại</td><td><code>/profile</code></td></tr>
+              <tr><td>Điều chỉnh mức độ Dark &amp; áp lực tâm lý</td><td><code>/tone dark</code> · <code>/tone căng</code> · <code>/tone nghẹt</code></td></tr>
+              <tr><td>Điều chỉnh mạch tình cảm trưởng thành (21+)</td><td><code>/intimacy tự nhiên</code> · <code>/intimacy nồng</code> · <code>/intimacy off</code></td></tr>
+              <tr><td>Đổi độ dài mỗi đoạn truyện</td><td><code>/length 1</code> · <code>/length 2</code> · <code>/length 3</code></td></tr>
+              <tr><td>Tua nhanh thời gian hoặc đổi địa điểm</td><td><code>/tua [thời gian/địa điểm]</code></td></tr>
+              <tr><td>Nhắn riêng ngoài truyện cho người dẫn truyện</td><td><code>(OOC: nội dung bạn muốn điều chỉnh)</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="chuyen-sinh">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">05 · Nối Tiếp Phòng Chat Mới</div>
+          <h2>Lệnh Chuyển Sinh Không Mất Ký Ức</h2>
+          <p>Khi cuộc trò chuyện đã dài, dùng Phần 1 ở cuối phòng chat cũ để xuất Hồ Sơ Ký Ức 10 mục, rồi dùng Phần 2 ở đầu phòng chat mới để nối mạch liền lạc.</p>
+        </div>
+
+        <div class="tab-btns" role="tablist" aria-label="Chọn phần lệnh Chuyển Sinh">
+          <button type="button" class="tab-btn active" data-cs-tab="part1">Phần 1 · Dán Cuối Phòng Cũ</button>
+          <button type="button" class="tab-btn" data-cs-tab="part2">Phần 2 · Dán Đầu Phòng Mới</button>
+        </div>
+
+        <div class="card tab-panel active" id="cs-part1">
+          <pre class="code-box" id="csText1">(OOC: LỆNH CHUYỂN SINH — TỔNG KẾT TOÀN BỘ HỒ SƠ KÝ ỨC ĐỂ NỐI TIẾP PHÒNG CHAT MỚI)
+
+Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY.
+- KHÔNG đẩy cốt truyện thêm, KHÔNG viết tiếp cảnh hay lời thoại mới.
+- KHÔNG dùng bất kỳ thẻ XML hay mã lập trình nào trong bản tổng kết này (chỉ dùng văn bản thuần, đề mục và gạch đầu dòng rõ ràng).
+- TUYỆT ĐỐI KHÔNG tóm tắt qua loa, KHÔNG bịa thêm chi tiết chưa từng xảy ra. Nếu không nhớ chắc, ghi [Chưa rõ - cần người chơi bổ sung].
+
+Hãy viết bản HỒ SƠ KÝ ỨC đầy đủ theo đúng 10 MỤC:
+I. MỐC THỜI GIAN & ĐỊA ĐIỂM HIỆN TẠI
+II. NHÂN VẬT CỦA NGƯỜI CHƠI & TRẠNG THÁI HIỆN TẠI
+III. BIÊN NIÊN SỬ DIỄN BIẾN (THEO TRÌNH TỰ THỜI GIAN)
+IV. TRẠNG THÁI & TÂM LÝ TRẦN MINH KHẢI (CHỐNG OOC)
+V. TƯỜNG LỬA NHẬN THỨC (AI BIẾT GÌ — AI CHƯA BIẾT GÌ)
+VI. HỒ SƠ VỤ ÁN "NGƯỜI PHỤC CHẾ" & ĐỘNG THÁI CẢNH SÁT
+VII. DANH BẠ NHÂN VẬT PHỤ ĐÃ XUẤT HIỆN
+VIII. LỜI HỨA, QUY ƯỚC & NHỮNG MỐI NGUY ĐANG TREO
+IX. KHUNG HÌNH ĐÓNG BĂNG CỦA CẢNH HIỆN TẠI (ĐỂ NỐI MẠCH LIỀN LẠC)
+X. CÀI ĐẶT TÔNG TRUYỆN & THỎA THUẬN OOC</pre>
+          <div class="btn-row" style="margin-top: 14px;">
+            <button type="button" class="btn btn-primary" data-copy-target="csText1">Sao chép Phần 1</button>
+          </div>
+        </div>
+
+        <div class="card tab-panel" id="cs-part2">
+          <pre class="code-box" id="csText2">(OOC: NẠP HỒ SƠ KÝ ỨC — NỐI TIẾP CÂU CHUYỆN TỪ PHÒNG CHAT CŨ)
+
+Dưới đây là toàn bộ HỒ SƠ KÝ ỨC 10 mục từ phòng trò chuyện trước. Hãy xử lý theo đúng 5 yêu cầu:
+1. Ghi nhận toàn bộ thông tin bên dưới là diễn biến chính thức — không tự sửa, không bỏ sót sự kiện đã xảy ra.
+2. Giữ nghiêm Tường Lửa Nhận Thức theo Mục V: Khải, cảnh sát và người chơi chỉ biết đúng phần ĐÃ BIẾT.
+3. Giữ nguyên tính cách Soft Yandere của Trần Minh Khải và quy tắc thuần nhập vai (cấm viết hộ hành động/thoại, cấm điểm số, cấm hỏi chọn A/B).
+4. Khôi phục chính xác thông tin vào khối Nhật Ký Cảnh gập gọn ở cuối đoạn và duy trì chuẩn thẻ HTML thông báo hệ thống / lệnh tương tác.
+5. Tóm tắt nối nhịp gọn trong 2–3 câu ngay tại KHUNG HÌNH ĐÓNG BĂNG (Mục IX), rồi tiếp tục câu chuyện tự nhiên từ đúng khoảnh khắc đó.
+
+--- BẮT ĐẦU HỒ SƠ KÝ ỨC ---
+
+[Dán toàn bộ bản Hồ Sơ Ký Ức 10 mục từ phòng chat cũ vào đây]
+
+--- KẾT THÚC HỒ SƠ KÝ ỨC ---</pre>
+          <div class="btn-row" style="margin-top: 14px;">
+            <button type="button" class="btn btn-primary" data-copy-target="csText2">Sao chép Phần 2</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Dưới Tán Hoa Nhài — Hồ Sơ Số 09</strong> · Thế giới thuần nhập vai hư cấu dành cho độc giả trưởng thành (21+).</p>
+    </div>
+  </footer>
+
+  <script>
+    const PRESETS = {
+      1: {
+        name: "Hạ Vy",
+        age: "24 tuổi · Nữ",
+        job: "Thiết kế đồ họa tại một công ty truyền thông ở trung tâm Sương Cảng, thường xuyên tăng ca muộn sau 22 giờ.",
+        look: "Áo khoác dạ mỏng màu be ướt sũng vai, đeo túi vải tote, tóc cột thấp rối nhẹ vì gió mưa.",
+        trait: "Trầm tĩnh, quan sát nhanh, hay giấu mệt mỏi một mình; xưng tôi/anh (hoặc chuyển em/anh tùy nhịp).",
+        react: "Đứng khựng cố giữ nhịp thở bình tĩnh, tránh tỏ ra hoảng loạn trước mặt người nguy hiểm.",
+        why: "Mưa lớn bất ngờ khi đi bộ từ trạm xe buýt về căn hộ thuê gần Phố Cổ Bến Đèn; ô bị gió lật nên rẽ tắt qua con hẻm sau Xưởng Nhài Mộc lúc 23:15.",
+        habit: "Hay bỏ bữa tối khi bận, dễ lạnh tay khi trời mưa, thích uống trà gừng mật ong.",
+        secret: "Trong túi áo vẫn giữ chiếc điện thoại đang ở chế độ màn hình sáng, chưa kịp khóa."
+      },
+      2: {
+        name: "Minh Anh",
+        age: "23 tuổi · Nữ",
+        job: "Dịch giả sách tự do làm việc tại nhà, mới chuyển tới căn gác mái đối diện con hẻm Nhài Mộc được hai tuần.",
+        look: "Áo len cổ lọ màu kem, khoác vội áo mưa mỏng trong suốt, tay cầm đèn pin nhỏ.",
+        trait: "Sống khép kín, tinh tế, hay thức khuya; nói chuyện nhỏ nhẹ nhưng rất nhạy với chi tiết bất thường.",
+        react: "Lùi chậm nửa bước, phản xạ tìm khoảng cách an toàn nhưng không dễ bật khóc.",
+        why: "Xuống con hẻm sau nhà tìm con mèo hoang hay cho ăn bị chạy mất giữa cơn mưa rào lúc 23:15 và vô tình rọi đèn trúng dáng người cạnh chiếc túi bạt.",
+        habit: "Ngủ rất nông, dị ứng hải sản, hay uống sữa ấm trước khi ngủ.",
+        secret: "Hai đêm trước từng đứng trên ban công nhìn thấy ánh đèn lạ hắt ra từ tầng hầm Nhài Mộc nhưng tưởng là kho lạnh."
+      },
+      3: {
+        name: "Thiên Ân",
+        age: "26 tuổi · Nữ",
+        job: "Quản lý phòng trưng bày nghệ thuật nhỏ tại Sương Cảng, từng gửi tranh phục chế tại Xưởng Nhài Mộc vài lần.",
+        look: "Áo sơ mi tối màu và áo khoác măng tô đen, giày bốt thấp dính nước mưa.",
+        trait: "Lịch thiệp, sắc sảo, giao tiếp khéo léo nhưng luôn giữ sự cảnh giác ngầm.",
+        react: "Giữ vẻ mặt điềm tĩnh, thử dùng lời nói khéo léo thăm dò thay vì đối đầu trực diện.",
+        why: "Nhớ ra để quên chìa khóa phòng trưng bày trên bàn tiếp khách lúc ghé lấy tranh buổi chiều; đi vòng lối cửa sau lúc 23:15 vì thấy đèn còn sáng.",
+        habit: "Uống cà phê đen ít đường, rất nhạy với mùi hóa chất và mùi hoa.",
+        secret: "Đang lưu số điện thoại của một phóng viên quen chuyên viết mảng tin pháp luật ở Sương Cảng."
+      }
+    };
+
+    const fields = {
+      name: document.getElementById("f-name"),
+      age: document.getElementById("f-age"),
+      job: document.getElementById("f-job"),
+      look: document.getElementById("f-look"),
+      trait: document.getElementById("f-trait"),
+      react: document.getElementById("f-react"),
+      why: document.getElementById("f-why"),
+      habit: document.getElementById("f-habit"),
+      secret: document.getElementById("f-secret")
+    };
+    const outputEl = document.getElementById("profileOutput");
+
+    function renderProfile() {
+      const v = (el, fallback) => (el.value.trim() || fallback);
+      outputEl.textContent =
+`[HỒ SƠ NHÂN VẬT — DƯỚI TÁN HOA NHÀI]
+- Tên nhân vật: ${v(fields.name, "[Điền tên của bạn]")}
+- Tuổi (21+) & Giới tính: ${v(fields.age, "[21+ · Giới tính]")}
+- Công việc / Đời sống tại Sương Cảng: ${v(fields.job, "[Công việc của bạn]")}
+- Ngoại hình & Trang phục đêm mưa 13/11: ${v(fields.look, "[Ngoại hình & trang phục]")}
+- Tính cách & Cách xưng hô: ${v(fields.trait, "[3–4 nét tính cách]")}
+- Phản xạ khi gặp nguy hiểm: ${v(fields.react, "[Phản xạ thường thấy]")}
+- Lý do vô tình có mặt ở con hẻm sau Xưởng Nhài Mộc lúc 23:15: ${v(fields.why, "[Lý do đi ngang con hẻm mưa]")}
+- Thói quen nhỏ / Món ăn uống thích hoặc dị ứng: ${v(fields.habit, "[Thói quen nhỏ]")}
+- Bí mật riêng (Trần Minh Khải và cảnh sát sẽ không tự biết): ${v(fields.secret, "[Bí mật riêng hoặc ghi Không]")}`;
+    }
+
+    Object.values(fields).forEach((el) => el.addEventListener("input", renderProfile));
+
+    document.querySelectorAll("[data-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = PRESETS[btn.dataset.preset];
+        Object.keys(fields).forEach((k) => { fields[k].value = p[k]; });
+        renderProfile();
+      });
+    });
+
+    async function copyText(text, btn) {
+      const oldLabel = btn.textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = "Đã sao chép!";
+      } catch {
+        btn.textContent = "Hãy bôi đen để sao chép";
+      }
+      setTimeout(() => { btn.textContent = oldLabel; }, 1800);
+    }
+
+    document.getElementById("copyProfileBtn").addEventListener("click", (e) => {
+      copyText(outputEl.textContent, e.currentTarget);
+    });
+
+    document.querySelectorAll("[data-copy-target]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.copyTarget);
+        copyText(target.textContent, btn);
+      });
+    });
+
+    document.querySelectorAll("[data-cs-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-cs-tab]").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("cs-" + btn.dataset.csTab).classList.add("active");
+      });
+    });
+
+    renderProfile();
+  </script>
+</body>
+</html>
